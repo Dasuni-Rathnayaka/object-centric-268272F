@@ -1,0 +1,13 @@
+{
+  "id": "dasurathnayaka/nn2-movi-c-64-prep",
+  "title": "nn2 movi-c 64 prep",
+  "code_file": "prep_data.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["dasurathnayaka/nn2-steve-code"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

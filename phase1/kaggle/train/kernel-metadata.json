@@ -1,0 +1,14 @@
+{
+  "id": "dasurathnayaka/nn2-steve-movi-c-train",
+  "title": "nn2 steve movi-c train",
+  "code_file": "train_kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["dasurathnayaka/nn2-steve-code"],
+  "competition_sources": [],
+  "kernel_sources": ["dasurathnayaka/nn2-movi-c-64-prep"]
+}
