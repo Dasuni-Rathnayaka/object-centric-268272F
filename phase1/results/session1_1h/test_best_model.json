@@ -1,0 +1,9 @@
+{
+  "model": "/kaggle/working/run/best_model.pt",
+  "split": "test",
+  "clips": 3996,
+  "ep_len": 6,
+  "fg_ari": 38.976521922661824,
+  "mbo": 24.8255558013916,
+  "clips_without_fg": 5
+}
