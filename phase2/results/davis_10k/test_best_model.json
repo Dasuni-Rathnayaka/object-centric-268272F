@@ -1,0 +1,9 @@
+{
+  "model": "runs/davis/best_model.pt",
+  "split": "test",
+  "clips": 323,
+  "ep_len": 6,
+  "fg_ari": 8.95324626262629,
+  "mbo": 24.203479766845703,
+  "clips_without_fg": 0
+}
