@@ -1,0 +1,14 @@
+{
+  "id": "dasurathnayaka/nn2-phase3-co3d",
+  "title": "nn2 phase3 co3d",
+  "code_file": "run_kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["dasurathnayaka/nn2-steve-phase3-code"],
+  "competition_sources": [],
+  "kernel_sources": ["dasurathnayaka/nn2-phase2-data-prep"]
+}
