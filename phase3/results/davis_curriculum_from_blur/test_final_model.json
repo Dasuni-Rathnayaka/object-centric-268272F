@@ -1,0 +1,11 @@
+{
+  "model": "/kaggle/working/curriculum_from_blur/final_model.pt",
+  "split": "test",
+  "blur_sigma": 0.0,
+  "saturation": 1.0,
+  "clips": 323,
+  "ep_len": 6,
+  "fg_ari": 9.101876937040563,
+  "mbo": 25.48890495300293,
+  "clips_without_fg": 0
+}

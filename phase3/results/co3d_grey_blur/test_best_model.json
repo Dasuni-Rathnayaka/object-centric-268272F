@@ -1,0 +1,11 @@
+{
+  "model": "/kaggle/working/grey_blur/best_model.pt",
+  "split": "test",
+  "blur_sigma": 2.0,
+  "saturation": 0.0,
+  "clips": 3128,
+  "ep_len": 6,
+  "fg_ari": 0.12812299807815503,
+  "mbo": 31.684600830078125,
+  "clips_without_fg": 6
+}

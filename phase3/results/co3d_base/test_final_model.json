@@ -1,0 +1,11 @@
+{
+  "model": "/kaggle/working/base/final_model.pt",
+  "split": "test",
+  "blur_sigma": 0.0,
+  "saturation": 1.0,
+  "clips": 3128,
+  "ep_len": 6,
+  "fg_ari": 0.032030749519538756,
+  "mbo": 34.52168655395508,
+  "clips_without_fg": 6
+}
